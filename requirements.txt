@@ -1,0 +1,2 @@
+loguru>=0.5.0
+tzdata>=2020.1; sys_platform == "win32"
